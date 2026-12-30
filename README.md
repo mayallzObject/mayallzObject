@@ -1,27 +1,11 @@
+# Hi, I'm Ivaylo
 
+Senior React Native developer in Sofia, Bulgaria. I build mobile apps and the shared component libraries behind them.
 
-Hi there, I'm Ivo! I've recently graduated from Codaisseur Academy as a Full-Stack Web Developer. 
-⚡ I am relatively new to coding, but I am open-minded and eager to learn. 
-🔭 You can find more about me on my [LinkedIn](https://www.linkedin.com/in/ivaylo-ivo-yankov/).
- 
- 
-JavaScript, React, Vue 2 + 3, NodeJS, Express, SequelizeORM, GraphQL, TypeScript,
-CSS, Sass, Material-UI, Bootstrap, Jest, REST APIs .
+- **Most recently:** sole maintainer of a component library for React web and React Native, used by 50+ developers and designers
+- **Before that:** helped move a sportsbook from React to React Native and launch the app
+- **Work with:** React Native, Expo, React, TypeScript, Redux Toolkit, Storybook, Detox, Playwright
 
-    
-<!--
-**mayallzObject/mayallzObject** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Most of my work is in private company repositories. Here are two personal projects:
 
-
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/ivaylo-d-yankov)
